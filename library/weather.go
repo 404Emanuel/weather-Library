@@ -1,4 +1,4 @@
-package weather
+package library
 
 import "errors"
 
